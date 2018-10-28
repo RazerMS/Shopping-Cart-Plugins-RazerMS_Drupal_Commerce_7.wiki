@@ -9,4 +9,4 @@
 6. Save Configuration. You are Done!
 
 ### Downloads
-[MOLPay Normal Integration Plugin for Drupal 7.x.x & above](https://github.com/MOLPay/Drupal_Plugin/releases/tag/v1.3/commerce_molpay_normal.zip)
+[MOLPay Normal Integration Plugin for Drupal 7.x.x & above](https://github.com/MOLPay/Drupal_Plugin/releases/download/v1.3/commerce_molpay_normal.zip)
