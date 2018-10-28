@@ -21,7 +21,8 @@ Installations
 5. After enable the plugin, now navigate to `Commerce`, select `Configuration > Payment gateways`.
 6. Click `Add payment gateway`, now you can select `MOLPay Normal Payment Gateway` and create the payment method for your site.
 7. Enter the required configuration setting such as Mode, Merchant ID, Verify Key, and Secret Key. Option `Mode` is for either `Sandbox` or `Production` environment. 
-8. You can obtain your configuration setting via [MOLPay Merchant Portal](https://portal.molpay.com), the information can be obtained from `Transaction > Transaction Settings > End Point Setting`.
+8. You can obtain your configuration setting via [MOLPay Merchant Portal](https://portal.molpay.com).
+9. After login to MOLPay Merchant Portal, navigate to `Transaction > Transaction Settings > End Point Setting` to obtain the information.
 
 Downloads
 ---------
