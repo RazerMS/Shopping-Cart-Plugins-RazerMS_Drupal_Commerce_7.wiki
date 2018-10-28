@@ -8,7 +8,6 @@ Supported Version
 
 Notes
 -----
-
 MOLPay Sdn. Bhd. is not responsible for any problems that might arise from the use of this module. 
 Use at your own risk. Please backup any critical data before proceeding. For any query or 
 assistance, please email support@molpay.com 
@@ -18,7 +17,7 @@ Installations
 1. Download this plugin.
 2. Login to your Drupal dashboard, navigate to `Extend`.
 3. Select install new module, upload the plugin and proceed the installation.
-4. Once finish installation, back to `Extend`. Check the `Commerce MOLPay Normal` and scroll to the bottom of the page and click `install` button.
+4. Once finish installation, back to `Extend`. Tick the `Commerce MOLPay Normal` and scroll to the bottom of the page and click `install` button.
 5. After enable the plugin, now navigate to `Commerce`, select `Configuration > Payment gateways`.
 6. Click `Add payment gateway`, now you can select `MOLPay Normal Payment Gateway` and create the payment method for your site.
 7. Enter the required configuration setting such as Mode, Merchant ID, Verify Key, and Secret Key. Option `Mode` is for either `Sandbox` or `Production` environment. 
@@ -32,11 +31,9 @@ Contribution
 ------------
 You can contribute to this plugin by sending the pull request to this repository.
 
-
 Issues
 ------------
 Submit issue to this [repository](https://github.com/MOLPay/Drupal_Plugin/issues) or email to our support@molpay.com
-
 
 Support
 -------
