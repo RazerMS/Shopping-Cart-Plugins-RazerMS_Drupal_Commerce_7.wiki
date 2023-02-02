@@ -27,7 +27,7 @@ Installations
 Downloads
 ---------
 
-* [Razer Merchant Services Normal Integration Plugin for Drupal 9.5.x](https://github.com/RazerMS/Shopping-Cart-Plugins-RazerMS_Drupal_Commerce_7/files/10566374/commerce_razermerchantservices_normal.zip) (_Recommended_)
+* [Razer Merchant Services Normal Integration Plugin for Drupal 9.5.x](https://github.com/RazerMS/Shopping-Cart-Plugins-RazerMS_Drupal_Commerce_7/files/10567019/commerce_razermerchantservices_normal.zip) (_Recommended_)
 
 Contribution
 ------------
